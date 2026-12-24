@@ -1,0 +1,29 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "nxtstage",
+  "displayName": "NXT Stage",
+  "version": "1.0.0",
+  "description": "Plan US trade show booth rentals, convention-center CWT drayage, LTL freight BOLs, custom displays, and event swag with instant live pricing.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Compare 10x20 turnkey trade show booth rentals for CES Las Vegas",
+    "Calculate convention-center CWT drayage and LTL freight for an 800 lb booth crate",
+    "Price custom backlit displays, table covers, and promotional event swag with bundle savings"
+  ],
+  "author": {
+    "name": "NXT Stage LLC",
+    "url": "https://nxtstage.biz"
+  },
+  "homepage": "https://nxtstage.biz/mcp",
+  "repository": "https://github.com/Frankliu6892/nxtstage",
+  "license": "MIT",
+  "keywords": [
+    "trade-show",
+    "events",
+    "booth-rental",
+    "drayage",
+    "freight",
+    "swag",
+    "exhibits"
+  ]
+}

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <defs>
+    <radialGradient id="iconBg" cx="50%" cy="42%" r="60%">
+      <stop offset="0%" stop-color="#111c33" />
+      <stop offset="100%" stop-color="#060a12" />
+    </radialGradient>
+    <linearGradient id="iconBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34d399" />
+      <stop offset="55%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#fde047" />
+    </linearGradient>
+    <linearGradient id="isoLeft" x1="120" y1="120" x2="256" y2="376" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6ee7b7" />
+      <stop offset="55%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#047857" />
+    </linearGradient>
+    <linearGradient id="isoRight" x1="256" y1="120" x2="392" y2="376" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="60%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="isoFloor" x1="140" y1="272" x2="372" y2="404" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34d399" />
+      <stop offset="100%" stop-color="#065f46" />
+    </linearGradient>
+    <linearGradient id="isoSpark" x1="190" y1="140" x2="322" y2="314" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fef08a" />
+      <stop offset="50%" stop-color="#fde047" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+  </defs>
+
+  <!-- 10% transparent safe margin around 408x408 squircle -->
+  <rect x="52" y="52" width="408" height="408" rx="98" fill="url(#iconBg)" stroke="url(#iconBorder)" stroke-width="10" />
+
+  <!-- Isometric 3D Trade Show Booth Stage -->
+  <polygon points="256,110 124,186 124,338 256,262" fill="url(#isoLeft)" />
+  <polygon points="256,110 388,186 388,338 256,262" fill="url(#isoRight)" />
+  <polygon points="256,262 388,338 256,410 124,338" fill="url(#isoFloor)" />
+  <polygon points="256,278 356,336 256,392 156,336" fill="#090d16" opacity="0.58" />
+
+  <!-- 4-Point Spark -->
+  <path
+    d="M 256 144
+       Q 268 242, 366 254
+       Q 268 266, 256 364
+       Q 244 266, 146 254
+       Q 244 242, 256 144 Z"
+    fill="url(#isoSpark)"
+  />
+  <circle cx="256" cy="254" r="18" fill="#ffffff" />
+</svg>

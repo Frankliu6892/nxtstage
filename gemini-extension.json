@@ -1,0 +1,10 @@
+{
+  "name": "nxtstage",
+  "version": "1.0.0",
+  "description": "Plan US trade show booth rentals, convention-center CWT drayage, LTL freight BOLs, custom displays, and event swag with instant live pricing.",
+  "mcpServers": {
+    "nxtstage": {
+      "httpUrl": "https://nxtstage.biz/api/mcp"
+    }
+  }
+}
