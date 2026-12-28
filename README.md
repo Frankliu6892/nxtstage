@@ -42,6 +42,23 @@ gemini mcp add --transport http nxtstage https://nxtstage.biz/api/mcp
 
 ---
 
+## Run via Node.js Stdio Bridge (Claude Desktop, Cursor, Windsurf)
+
+This repository also includes a zero-dependency TypeScript stdio-to-Streamable-HTTPS bridge (`src/index.ts` → `dist/index.js`) strictly pinned to `https://nxtstage.biz/api/mcp` with zero local filesystem, shell, or environment secret access:
+
+```json
+{
+  "mcpServers": {
+    "nxtstage": {
+      "command": "node",
+      "args": ["/path/to/nxtstage/dist/index.js"]
+    }
+  }
+}
+```
+
+---
+
 ## Connect in Gemini Enterprise & Google ADK
 
 ### Gemini Enterprise (Google Cloud Console)

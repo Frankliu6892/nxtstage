@@ -1,0 +1,57 @@
+{
+  "name": "@nxtstage/mcp",
+  "version": "2.6.2",
+  "description": "Zero-auth TypeScript MCP stdio-to-Streamable-HTTP bridge and Google Antigravity / Gemini CLI plugin for NXT Stage US trade show booth rentals, custom print displays, POD event swag, LTL freight BOLs, and convention-center CWT drayage.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "nxtstage-mcp": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "src",
+    "plugin.json",
+    "gemini-extension.json",
+    "mcp_config.json",
+    "skills",
+    "assets",
+    "SECURITY.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node ./dist/index.js",
+    "test": "node --test ./test/bridge.test.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Frankliu6892/nxtstage.git"
+  },
+  "homepage": "https://nxtstage.biz/mcp",
+  "bugs": {
+    "url": "https://github.com/Frankliu6892/nxtstage/issues",
+    "email": "hello@nxtstage.biz"
+  },
+  "author": "NXT Stage LLC <hello@nxtstage.biz> (https://nxtstage.biz)",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "trade-show",
+    "booth-rental",
+    "drayage",
+    "freight",
+    "events",
+    "swag"
+  ],
+  "devDependencies": {
+    "@types/node": "22.13.10",
+    "typescript": "5.8.2"
+  }
+}
