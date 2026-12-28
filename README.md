@@ -1,5 +1,7 @@
 # NXT Stage — Trade Show Booth, Freight, Drayage & Event Swag MCP
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/frankliu6892-nxtstage-66uzch?v=a95997daf5d24a9ee084e1cd1bfa2b76)](https://m8ven.ai/mcp/frankliu6892-nxtstage-66uzch?s=readme)
+
 Zero-auth Streamable HTTP Model Context Protocol (MCP) plugin and Gemini CLI extension for **NXT Stage** (`https://nxtstage.biz/api/mcp`).
 
 Plan US trade show exhibitions end-to-end with live itemized pricing—covering turnkey modular inline and island booth rentals (or purchase-to-own), custom print displays, 9 sqm shell-scheme kits, promotional event swag, convention-center CWT drayage calculations, Freeman/GES package comparisons, artwork bleed specs, and live LTL freight quoting & Bill of Lading dispatch.
