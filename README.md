@@ -7,6 +7,7 @@ Zero-auth Streamable HTTP Model Context Protocol (MCP) plugin and Gemini CLI ext
 Plan US trade show exhibitions end-to-end with live itemized pricing—covering turnkey modular inline and island booth rentals (or purchase-to-own), custom print displays, 9 sqm shell-scheme kits, promotional event swag, convention-center CWT drayage calculations, Freeman/GES package comparisons, artwork bleed specs, and live LTL freight quoting & Bill of Lading dispatch.
 
 - **Endpoint:** `https://nxtstage.biz/api/mcp` (`Streamable HTTP`, TLS, zero API key required)
+- **Official AI Directories:** [OpenAI ChatGPT & Codex App Directory](https://chatgpt.com/apps) (`@NXT Stage`) · [Anthropic Claude Directory](https://claude.ai/directory/nxt-stage) · [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=biz.nxtstage)
 - **Documentation & Live Explorer:** [https://nxtstage.biz/mcp](https://nxtstage.biz/mcp)
 - **Open Benchmark Dataset:** Published on CERN Zenodo
 
