@@ -13,6 +13,26 @@ Plan US trade show exhibitions end-to-end with live itemized pricing—covering 
 
 ---
 
+## Install Agent Skills (`npx skills` / `skills.sh` — Claude Code, Cursor, Codex, Copilot, Windsurf, OpenCode)
+
+Install all 3 standalone trade show & conference execution skills (`trade-show-planner`, `freeman-drayage-auditor`, and `conference-banners-and-swag`) into any coding or operations agent in one command:
+
+```bash
+npx skills add Frankliu6892/nxtstage
+```
+
+Or install a single targeted skill:
+
+```bash
+npx skills add Frankliu6892/nxtstage --skill trade-show-planner
+npx skills add Frankliu6892/nxtstage --skill freeman-drayage-auditor
+npx skills add Frankliu6892/nxtstage --skill conference-banners-and-swag
+```
+
+Every skill works both with the native `nxtstage` MCP server **and** via zero-auth HTTP fallback against `https://nxtstage.biz/api/mcp` when MCP is not pre-configured.
+
+---
+
 ## Install in Google Antigravity
 
 ### From GitHub (Immediate)
