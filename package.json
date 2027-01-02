@@ -1,6 +1,6 @@
 {
   "name": "@nxtstage/mcp",
-  "version": "2.6.3",
+  "version": "2.6.4",
   "description": "Zero-auth TypeScript MCP stdio-to-Streamable-HTTP bridge and Google Antigravity / Gemini CLI plugin for NXT Stage US trade show booth rentals, custom print displays, POD event swag, LTL freight BOLs, and convention-center CWT drayage.",
   "type": "module",
   "main": "./dist/index.js",

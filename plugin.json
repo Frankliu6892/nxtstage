@@ -1,7 +1,7 @@
 {
   "name": "nxtstage",
   "displayName": "NXT Stage",
-  "version": "2.6.3",
+  "version": "2.6.4",
   "description": "Plan US trade show booth rentals, convention-center CWT drayage, LTL freight BOLs, custom displays, and event swag with instant live pricing.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
